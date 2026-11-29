@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T12:21:37.774Z",
+  "generatedAt": "2026-11-29T04:02:00.076Z",
   "bot": {
     "name": "Rimuru-MD",
-    "version": "5.0-rev",
+    "version": "5.3.18",
     "prefix": "."
   },
   "stats": {
@@ -1713,7 +1713,7 @@
       "description": "Membalik susunan teks",
       "usage": ".fliptext <teks>",
       "examples": [
-        ".fliptext Rimuru MD"
+        ".fliptext Rimuru-MD"
       ],
       "flags": {
         "limit": true
