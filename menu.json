@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T04:02:00.076Z",
+  "generatedAt": "2026-11-29T04:23:44.440Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
     "prefix": "."
   },
   "stats": {
-    "commands": 1389,
-    "categories": 36,
-    "aliases": 2870,
+    "commands": 1390,
+    "categories": 35,
+    "aliases": 2869,
     "withDescription": 1385
   },
   "categories": [
@@ -16,19 +16,19 @@
       "id": "main",
       "label": "MAIN",
       "emoji": "🏠",
-      "count": 36
+      "count": 37
     },
     {
       "id": "utility",
       "label": "UTILITY",
       "emoji": "🔧",
-      "count": 2
+      "count": 1
     },
     {
       "id": "tools",
       "label": "TOOLS",
       "emoji": "🛠️",
-      "count": 178
+      "count": 179
     },
     {
       "id": "fun",
@@ -46,7 +46,7 @@
       "id": "download",
       "label": "DOWNLOAD",
       "emoji": "📥",
-      "count": 64
+      "count": 65
     },
     {
       "id": "search",
@@ -70,7 +70,7 @@
       "id": "ai",
       "label": "AI",
       "emoji": "🤖",
-      "count": 79
+      "count": 80
     },
     {
       "id": "group",
@@ -112,7 +112,7 @@
       "id": "canvas",
       "label": "CANVAS",
       "emoji": "🎨",
-      "count": 81
+      "count": 83
     },
     {
       "id": "random",
@@ -163,12 +163,6 @@
       "count": 1
     },
     {
-      "id": "elaina",
-      "label": "ELAINA",
-      "emoji": "📋",
-      "count": 3
-    },
-    {
       "id": "internet",
       "label": "INTERNET",
       "emoji": "📋",
@@ -178,7 +172,7 @@
       "id": "maker",
       "label": "MAKER",
       "emoji": "✨",
-      "count": 59
+      "count": 58
     },
     {
       "id": "music",
@@ -320,6 +314,18 @@
       ],
       "flags": {},
       "type": "plugin"
+    },
+    {
+      "name": "creator",
+      "aliases": [],
+      "category": "main",
+      "description": null,
+      "usage": ".creator",
+      "examples": [],
+      "flags": {
+        "limit": true
+      },
+      "type": "legacy"
     },
     {
       "name": "creator2",
@@ -550,7 +556,6 @@
     {
       "name": "owner",
       "aliases": [
-        "creator",
         "dev",
         "developer"
       ],
@@ -793,23 +798,6 @@
         ".usercard"
       ],
       "flags": {},
-      "type": "plugin"
-    },
-    {
-      "name": "inspect",
-      "aliases": [
-        "cekgrup",
-        "ceksaluran"
-      ],
-      "category": "utility",
-      "description": "Inspect info grup atau saluran WhatsApp via link",
-      "usage": ".inspect <link grup/saluran>",
-      "examples": [
-        ".inspect https://chat.whatsapp.com/xxx"
-      ],
-      "flags": {
-        "limit": true
-      },
       "type": "plugin"
     },
     {
@@ -2018,6 +2006,23 @@
       "usage": ".imgtoprompt (reply gambar)",
       "examples": [
         ".imgtoprompt"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "inspect",
+      "aliases": [
+        "cekgrup",
+        "ceksaluran"
+      ],
+      "category": "tools",
+      "description": "Inspect info grup atau saluran WhatsApp via link",
+      "usage": ".inspect <link grup/saluran>",
+      "examples": [
+        ".inspect https://chat.whatsapp.com/xxx"
       ],
       "flags": {
         "limit": true
@@ -7015,6 +7020,23 @@
       "type": "plugin"
     },
     {
+      "name": "tiklydown",
+      "aliases": [
+        "ttdl2",
+        "tiktokalt"
+      ],
+      "category": "download",
+      "description": "Downloader TikTok alternatif",
+      "usage": ".tiklydown <url>",
+      "examples": [
+        ".tiklydown https://vt.tiktok.com/xxxx"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
       "name": "tiktok",
       "aliases": [
         "ttmp4",
@@ -7078,7 +7100,6 @@
       "name": "ttalt",
       "aliases": [
         "tt3",
-        "tiktokalt",
         "ttdlalt",
         "tiktok3"
       ],
@@ -9470,6 +9491,22 @@
         ".chatai persona save:kucing Kamu {nama}, kucing oren yang males tapi pinter"
       ],
       "flags": {},
+      "type": "plugin"
+    },
+    {
+      "name": "chatdeepai",
+      "aliases": [
+        "deepaiv2"
+      ],
+      "category": "ai",
+      "description": "Chat DeepAI/DeepSeek tanpa API key",
+      "usage": ".chatdeepai <pertanyaan>",
+      "examples": [
+        ".chatdeepai jelaskan AI"
+      ],
+      "flags": {
+        "limit": true
+      },
       "type": "plugin"
     },
     {
@@ -15418,6 +15455,23 @@
       "type": "plugin"
     },
     {
+      "name": "fakediscord",
+      "aliases": [
+        "dcfake",
+        "fakedc"
+      ],
+      "category": "canvas",
+      "description": "Membuat screenshot chat Discord palsu",
+      "usage": ".fakediscord <nama> | <pesan>",
+      "examples": [
+        ".fakediscord Aris Setiawan | Halo semuanya!"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
       "name": "fakedj",
       "aliases": [
         "djfake"
@@ -15623,6 +15677,23 @@
       "usage": ".fakenikah <nama1> | <nama2>",
       "examples": [
         ".fakenikah Rimuru |"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "fakenotifwa",
+      "aliases": [
+        "fakenotif",
+        "notifwa"
+      ],
+      "category": "canvas",
+      "description": "Membuat gambar tampilan fake notifikasi WhatsApp iOS",
+      "usage": ".fakenotifwa <nama> | <pesan> | [jam] | [tanggal]",
+      "examples": [
+        ".fakenotifwa Dinda Kirana | Jangan lupa istirahat ya! | 08.30 | Senin, 6 Maret"
       ],
       "flags": {
         "limit": true
@@ -18309,55 +18380,6 @@
       "type": "plugin"
     },
     {
-      "name": "chatdeepai",
-      "aliases": [
-        "deepaiv2"
-      ],
-      "category": "elaina",
-      "description": "Chat DeepAI/DeepSeek tanpa API key",
-      "usage": ".chatdeepai <pertanyaan>",
-      "examples": [
-        ".chatdeepai jelaskan AI"
-      ],
-      "flags": {
-        "limit": true
-      },
-      "type": "plugin"
-    },
-    {
-      "name": "fakediscord",
-      "aliases": [
-        "dcfake",
-        "fakedc"
-      ],
-      "category": "elaina",
-      "description": "Membuat screenshot chat Discord palsu",
-      "usage": ".fakediscord <nama> | <pesan>",
-      "examples": [
-        ".fakediscord Aris Setiawan | Halo semuanya!"
-      ],
-      "flags": {
-        "limit": true
-      },
-      "type": "plugin"
-    },
-    {
-      "name": "tiklydown",
-      "aliases": [
-        "ttdl2"
-      ],
-      "category": "elaina",
-      "description": "Downloader TikTok alternatif",
-      "usage": ".tiklydown <url>",
-      "examples": [
-        ".tiklydown https://vt.tiktok.com/xxxx"
-      ],
-      "flags": {
-        "limit": true
-      },
-      "type": "plugin"
-    },
-    {
       "name": "apkmirror",
       "aliases": [],
       "category": "internet",
@@ -18916,23 +18938,6 @@
       "usage": ".fakenote <name> | <pesan> | [avatar_url]",
       "examples": [
         ".fakenote @zidan.pratama | Jadilah manusia berkualitas tanpa menindas orang lain"
-      ],
-      "flags": {
-        "limit": true
-      },
-      "type": "plugin"
-    },
-    {
-      "name": "fakenotifwa",
-      "aliases": [
-        "fakenotif",
-        "notifwa"
-      ],
-      "category": "maker",
-      "description": "Membuat gambar tampilan fake notifikasi WhatsApp iOS",
-      "usage": ".fakenotifwa <nama> | <pesan> | [jam] | [tanggal]",
-      "examples": [
-        ".fakenotifwa Dinda Kirana | Jangan lupa istirahat ya! | 08.30 | Senin, 6 Maret"
       ],
       "flags": {
         "limit": true
