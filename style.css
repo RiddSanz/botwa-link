@@ -462,16 +462,36 @@ body::after {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
 }
 
-.dot-online {
+.dot-status {
   position: absolute;
   top: -3px;
   right: -3px;
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: var(--brand);
+  background: var(--text-4);
   border: 2px solid var(--surface-2);
 }
+.dot-status.is-online { background: var(--brand); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); animation: dot-pulse 2.4s ease-out infinite; }
+.dot-status.is-offline { background: #ef4444; }
+@keyframes dot-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+  70%, 100% { box-shadow: 0 0 0 6px rgba(37, 211, 102, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .dot-status.is-online { animation: none; } }
+
+.bot-status-text {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-4);
+}
+.bot-status-text.is-online { color: var(--brand-ink); }
+.bot-status-text.is-offline { color: #f87171; }
+
+.bot-item-card.is-offline .bot-avatar { filter: grayscale(0.7); opacity: 0.75; }
+.bot-item-card.is-offline .bot-title { color: var(--text-2); }
+.bot-item-card.is-offline .btn-item-wa { opacity: 0.55; }
 
 .bot-info-meta { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
 

@@ -1687,12 +1687,21 @@ const MENU = {
 };
 
 // 3. STATE MANAJEMEN
+// BOTS di atas = cadangan statis (bot utama/head). Daftar asli diambil dari
+// prod: status head + semua sesi jadibot, nama = nama akun WA-nya.
+const BOTS_API = 'https://status.paridx.my.id/jadibot/api/bots';
+const BOTS_REFRESH_MS = 60 * 1000;
+BOTS.forEach((b) => {
+  b.kind = b.kind || 'head';
+  b.status = b.status || 'unknown'; // online | offline | unknown
+});
+
 let selectedBotIndex = 0;
+let botPickedManually = false;
 try {
-  const saved = localStorage.getItem('rimuru_selected_bot');
-  if (saved !== null && !isNaN(parseInt(saved)) && BOTS[parseInt(saved)]) {
-    selectedBotIndex = parseInt(saved);
-  }
+  const savedNum = localStorage.getItem('rimuru_selected_bot_number');
+  const idx = savedNum ? BOTS.findIndex((b) => b.number === savedNum) : -1;
+  if (idx >= 0) selectedBotIndex = idx;
 } catch (e) {
   selectedBotIndex = 0;
 }
@@ -1830,22 +1839,35 @@ const AVATAR_GRADIENTS = [
   'linear-gradient(140deg, #f59e0b, #ef4444)'
 ];
 
+const BOT_STATUS_LABEL = { online: 'Online', offline: 'Offline', unknown: 'Mengecek…' };
+
+function avatarGradient(number) {
+  let h = 0;
+  for (const c of String(number)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return AVATAR_GRADIENTS[h % AVATAR_GRADIENTS.length];
+}
+
 function renderBotsList() {
   const container = document.getElementById('botListContainer');
   if (!container) return;
 
   container.innerHTML = BOTS.map((bot, idx) => {
     const isSelected = idx === selectedBotIndex;
-    const grad = AVATAR_GRADIENTS[idx % AVATAR_GRADIENTS.length];
+    const grad = avatarGradient(bot.number);
     const name = escapeHtml(bot.name);
+    const status = bot.status || 'unknown';
+    const statusLabel = bot.kind === 'head' && status === 'offline' && bot.disabled
+      ? 'Offline · dinonaktifkan'
+      : BOT_STATUS_LABEL[status];
+    const offline = status === 'offline';
     return `
-      <div class="bot-item-card${isSelected ? ' is-selected' : ''}">
+      <div class="bot-item-card${isSelected ? ' is-selected' : ''}${offline ? ' is-offline' : ''}">
         <button type="button" class="bot-item-left" data-action="select" data-idx="${idx}"
-          role="radio" aria-checked="${isSelected}" aria-label="Pilih bot ${name}">
+          role="radio" aria-checked="${isSelected}" aria-label="Pilih bot ${name} (${statusLabel})">
           <span class="radio-circle${isSelected ? ' checked' : ''}"></span>
           <span class="bot-avatar" style="background: ${grad};">
-            <span>${escapeHtml(bot.name.charAt(0))}</span>
-            <span class="dot-online"></span>
+            <span>${escapeHtml(bot.name.charAt(0).toUpperCase())}</span>
+            <span class="dot-status is-${status}" title="${statusLabel}"></span>
           </span>
           <span class="bot-info-meta">
             <span class="bot-name-line">
@@ -1854,11 +1876,12 @@ function renderBotsList() {
               ${isSelected ? '<span class="bot-selected-pill">Aktif</span>' : ''}
             </span>
             <span class="bot-number-text">${formatPhoneDisplay(bot.number)}</span>
+            <span class="bot-status-text is-${status}">${statusLabel}</span>
           </span>
         </button>
         <div class="bot-item-actions">
           <a href="${createWaUrl(bot.number, '.menu')}" target="_blank" rel="noopener noreferrer" class="btn-item-wa"
-            title="Chat WhatsApp dengan ${name}">
+            title="${offline ? name + ' sedang offline' : 'Chat WhatsApp dengan ' + name}">
             <svg width="15" height="15" aria-hidden="true"><use href="#i-wa"/></svg>
             <span>Chat</span>
           </a>
@@ -1866,20 +1889,109 @@ function renderBotsList() {
       </div>`;
   }).join('');
 
+  updateBotCounts();
   updateFloatingWa();
+}
+
+function updateBotCounts() {
+  const online = BOTS.filter((b) => b.status === 'online').length;
+  const known = BOTS.some((b) => b.status !== 'unknown');
+  const badge = document.getElementById('botBadgeCount');
+  if (badge) badge.textContent = known ? online + '/' + BOTS.length + ' Online' : BOTS.length + ' Bot';
+  const tab = document.getElementById('tabBotCount');
+  if (tab) tab.textContent = known ? online : BOTS.length;
+}
+
+function saveSelectedBot() {
+  try {
+    localStorage.setItem('rimuru_selected_bot_number', getSelectedBot().number);
+  } catch (e) { }
 }
 
 function selectBot(idx) {
   if (idx < 0 || idx >= BOTS.length) return;
   if (idx === selectedBotIndex) return;
   selectedBotIndex = idx;
-  try {
-    localStorage.setItem('rimuru_selected_bot', String(idx));
-  } catch (e) { }
+  botPickedManually = true;
+  saveSelectedBot();
 
   renderBotsList();
   updateCommandLinks();
-  showToast('Bot aktif: <strong>' + escapeHtml(BOTS[idx].name) + (BOTS[idx].tag ? ' (' + escapeHtml(BOTS[idx].tag) + ')' : '') + '</strong>');
+  const b = BOTS[idx];
+  const label = escapeHtml(b.name) + (b.tag ? ' (' + escapeHtml(b.tag) + ')' : '');
+  if (b.status === 'offline') {
+    showToast('<strong>' + label + '</strong> sedang offline, pesan mungkin tidak dibalas', 'error');
+  } else {
+    showToast('Bot aktif: <strong>' + label + '</strong>');
+  }
+}
+
+// Ambil status bot dari prod. Gagal → biarkan daftar terakhir (status "unknown").
+async function refreshBots() {
+  let data;
+  try {
+    const res = await fetch(BOTS_API, { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    data = await res.json();
+  } catch (e) {
+    console.warn('Status bot tidak bisa diambil:', e.message);
+    return;
+  }
+
+  const prevNumber = getSelectedBot()?.number;
+  const fallbackHead = BOTS.find((b) => b.kind === 'head') || {};
+  const list = [];
+
+  if (data.head && data.head.number) {
+    list.push({
+      kind: 'head',
+      name: data.head.name || fallbackHead.name || 'Rimuru',
+      number: String(data.head.number),
+      tag: 'Utama',
+      status: data.head.online ? 'online' : 'offline',
+      disabled: data.head.enabled === false,
+    });
+  }
+  (data.bots || []).forEach((b) => {
+    if (!b || !b.number || list.some((x) => x.number === String(b.number))) return;
+    list.push({
+      kind: 'jadibot',
+      name: (b.name && String(b.name).trim()) || 'Jadibot ' + String(b.number).slice(-4),
+      number: String(b.number),
+      tag: 'Jadibot',
+      status: b.online ? 'online' : 'offline',
+    });
+  });
+  if (!list.length) return;
+
+  // Online di atas; urutan asli (head dulu) dipertahankan dalam tiap kelompok.
+  list.sort((a, b) => Number(b.status === 'online') - Number(a.status === 'online'));
+
+  BOTS.length = 0;
+  BOTS.push(...list);
+
+  let idx = BOTS.findIndex((b) => b.number === prevNumber);
+  if (idx < 0) idx = 0;
+  // Bot terpilih mati & belum dipilih manual → pindah ke bot online pertama.
+  if (BOTS[idx].status !== 'online' && !botPickedManually) {
+    const firstOnline = BOTS.findIndex((b) => b.status === 'online');
+    if (firstOnline >= 0) idx = firstOnline;
+  }
+  selectedBotIndex = idx;
+  if (BOTS[idx].number !== prevNumber) saveSelectedBot();
+
+  renderBotsList();
+  updateCommandLinks();
+}
+
+function startBotStatusPolling() {
+  refreshBots();
+  setInterval(() => {
+    if (document.visibilityState === 'visible') refreshBots();
+  }, BOTS_REFRESH_MS);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') refreshBots();
+  });
 }
 
 // Update link WA tiap perintah tanpa re-render seluruh daftar
@@ -2668,10 +2780,8 @@ function initApp() {
   setText('totalFeatureCount', formattedTotal);
   setText('tabCmdCount', formattedTotal);
   setText('displayedCount', formattedTotal);
-  setText('botBadgeCount', BOTS.length + ' Bot');
-  setText('tabBotCount', BOTS.length);
-
   renderBotsList();
+  startBotStatusPolling();
   setupCategoriesFilter();
   setupSearch();
   setupMenuInteractions();
