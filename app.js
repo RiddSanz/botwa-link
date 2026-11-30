@@ -1873,7 +1873,7 @@ function renderBotsList() {
             <span class="bot-name-line">
               <strong class="bot-title">${name}</strong>
               ${bot.tag ? `<span class="bot-server-tag">${escapeHtml(bot.tag)}</span>` : ''}
-              ${isSelected ? '<span class="bot-selected-pill">Aktif</span>' : ''}
+              ${isSelected ? '<span class="bot-selected-pill">Selected</span>' : ''}
             </span>
             <span class="bot-number-text">${formatPhoneDisplay(bot.number)}</span>
             <span class="bot-status-text is-${status}">${statusLabel}</span>
