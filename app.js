@@ -1857,7 +1857,7 @@ function renderBotsList() {
     const name = escapeHtml(bot.name);
     const status = bot.status || 'unknown';
     const statusLabel = bot.kind === 'head' && status === 'offline' && bot.disabled
-      ? 'Offline · dinonaktifkan'
+      ? 'Offline · 403 Unavailable'
       : BOT_STATUS_LABEL[status];
     const offline = status === 'offline';
     return `
