@@ -5,9 +5,9 @@
 
 ✦ *Informasi Bot*
 • Nama   : Rimuru-MD
-• Fitur  : 1735 fitur
-• Versi  : 5.0-rev
-• Waktu  : 09:50:09 WIB
+• Fitur  : 1417 fitur
+• Versi  : 5.3.18
+• Waktu  : 12:17:04 WIB
 
 ✦ *Kelebihan Bot Ini*
 • Fast response
@@ -25,17 +25,17 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .benefitpremium
 ┆ ⇝ .buypanel
 ┆ ⇝ .carifitur
+┆ ⇝ .creator 🅛
 ┆ ⇝ .creator2 🅛
 ┆ ⇝ .credit
-┆ ⇝ .daftar
-┆ ⇝ .dashboard
+┆ ⇝ .dashboard 🅛
 ┆ ⇝ .donasi
 ┆ ⇝ .enable 🅛
 ┆ ⇝ .gbbot 🅛
 ┆ ⇝ .hargabot 🅛
 ┆ ⇝ .hargapanel 🅛
-┆ ⇝ .help
-┆ ⇝ .jadian 🅖
+┆ ⇝ .help 🅛
+┆ ⇝ .jadian 🅛 🅖
 ┆ ⇝ .jadibot
 ┆ ⇝ .leaderboard
 ┆ ⇝ .menu
@@ -47,7 +47,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .saluran
 ┆ ⇝ .sc
 ┆ ⇝ .seleksif02
-┆ ⇝ .sewa
+┆ ⇝ .sewa 🅛
 ┆ ⇝ .sewa2 🅛
 ┆ ⇝ .stats
 ┆ ⇝ .stopjadibot
@@ -56,11 +56,11 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .totalfitur
 ┆ ⇝ .tqto2
 ┆ ⇝ .usercard
+┆ ⇝ .verify 🅛
 ╰➤-------------------------------
 
 ╭➤--「UTILITY MENU 」
-┆ ⇝ .inspect 🅛
-┆ ⇝ .remind 🅛
+┆ ⇝ .reminder 🅛
 ╰➤-------------------------------
 
 ╭➤--「TOOLS MENU 」
@@ -74,14 +74,13 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .blurface 🅛
 ┆ ⇝ .breach 🅛
 ┆ ⇝ .bypass 🅛
-┆ ⇝ .calc
+┆ ⇝ .calc 🅛
 ┆ ⇝ .carbon 🅛
 ┆ ⇝ .caribug 🅛
 ┆ ⇝ .catbox 🅛
-┆ ⇝ .ccgen
+┆ ⇝ .ccgen 🅛
 ┆ ⇝ .cekidch
-┆ ⇝ .cekidgc 🅞
-┆ ⇝ .cekml
+┆ ⇝ .cekml 🅛
 ┆ ⇝ .ceknamadana 🅛
 ┆ ⇝ .cekplat 🅛
 ┆ ⇝ .cekrek 🅛
@@ -92,7 +91,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .collatz
 ┆ ⇝ .colongsw
 ┆ ⇝ .compresspdf 🅛
-┆ ⇝ .cuaca
+┆ ⇝ .cuaca 🅛
 ┆ ⇝ .dafont 🅛
 ┆ ⇝ .dbinary 🅛
 ┆ ⇝ .debiner
@@ -120,7 +119,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .ghuser
 ┆ ⇝ .grammarly 🅛
 ┆ ⇝ .grepplugin 🅞
-┆ ⇝ .gsmarena
+┆ ⇝ .gsmarena 🅛
 ┆ ⇝ .gsmarena2 🅛
 ┆ ⇝ .hapuswm 🅛
 ┆ ⇝ .hd2 🅛
@@ -139,8 +138,8 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .ip 🅛
 ┆ ⇝ .ipwho 🅛
 ┆ ⇝ .izen 🅛
-┆ ⇝ .jadwaltv
-┆ ⇝ .jarak
+┆ ⇝ .jadwaltv 🅛
+┆ ⇝ .jarak 🅛
 ┆ ⇝ .jjcapcut
 ┆ ⇝ .jne 🅛
 ┆ ⇝ .kalkulatormbg 🅛
@@ -157,13 +156,15 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .myip 🅞
 ┆ ⇝ .netprem 🅛
 ┆ ⇝ .nftools 🅛
-┆ ⇝ .nik
+┆ ⇝ .nik 🅛
 ┆ ⇝ .nikparser 🅛
 ┆ ⇝ .npmdl 🅛
 ┆ ⇝ .npmshield 🅛
 ┆ ⇝ .nulis 🅛
 ┆ ⇝ .objectdetection 🅛
+┆ ⇝ .ocekidgc 🅞 🅛
 ┆ ⇝ .ocr 🅛
+┆ ⇝ .oq 🅞
 ┆ ⇝ .ouo 🅛
 ┆ ⇝ .pastebin 🅛
 ┆ ⇝ .pddikti 🅛
@@ -173,12 +174,11 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .promptcode 🅛
 ┆ ⇝ .proxy 🅛
 ┆ ⇝ .ptv 🅛
-┆ ⇝ .q 🅞
 ┆ ⇝ .qrcodefile 🅛
 ┆ ⇝ .qrcustom 🅛
+┆ ⇝ .quoted 🅞
 ┆ ⇝ .qwa 🅛
 ┆ ⇝ .randomname 🅛
-┆ ⇝ .rch 🅟 🅛
 ┆ ⇝ .reactch 🅛
 ┆ ⇝ .readmore 🅛
 ┆ ⇝ .readqr 🅛
@@ -186,12 +186,13 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .remini 🅛
 ┆ ⇝ .removebg 🅛
 ┆ ⇝ .removewm 🅛
-┆ ⇝ .resize
+┆ ⇝ .resize 🅛
 ┆ ⇝ .resizevideo 🅛
+┆ ⇝ .rvo 🅛
 ┆ ⇝ .s2c
 ┆ ⇝ .scanrepo 🅛
 ┆ ⇝ .searchcode
-┆ ⇝ .searchgist
+┆ ⇝ .searchgist 🅛
 ┆ ⇝ .sendngl
 ┆ ⇝ .setbio 🅞
 ┆ ⇝ .setname 🅞
@@ -234,7 +235,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .upload
 ┆ ⇝ .upvidey 🅛
 ┆ ⇝ .usernamegen
-┆ ⇝ .vgist
+┆ ⇝ .vgist 🅛
 ┆ ⇝ .videotranscribe 🅛
 ┆ ⇝ .vocalcut 🅛
 ┆ ⇝ .vocalremover 🅛
@@ -242,38 +243,37 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .web2zip 🅛
 ┆ ⇝ .whatmusic 🅛
 ┆ ⇝ .wisedetail 🅛
-┆ ⇝ .worldtime
+┆ ⇝ .worldtime 🅛
 ╰➤-------------------------------
 
 ╭➤--「FUN MENU 」
 ┆ ⇝ .akankah
 ┆ ⇝ .alay 🅛
-┆ ⇝ .angka
+┆ ⇝ .angka 🅛
 ┆ ⇝ .apakah
-┆ ⇝ .ara
+┆ ⇝ .ara 🅛
 ┆ ⇝ .artinama2 🅛
 ┆ ⇝ .autorimuru
 ┆ ⇝ .bagaimana
 ┆ ⇝ .bego 🅖
-┆ ⇝ .benarkah
+┆ ⇝ .benarkah 🅛
 ┆ ⇝ .berapa
 ┆ ⇝ .bisakah
 ┆ ⇝ .bucin
 ┆ ⇝ .burik 🅛
-┆ ⇝ .cantikcek
-┆ ⇝ .cekfemboy 🅛
-┆ ⇝ .cekkhodam
+┆ ⇝ .cantikcek 🅛
+┆ ⇝ .cekkhodam 🅛
 ┆ ⇝ .cekkontol
-┆ ⇝ .cekmemek
+┆ ⇝ .cekmemek 🅛
 ┆ ⇝ .cekotot
 ┆ ⇝ .cekpacar 🅖
 ┆ ⇝ .cekperforma
-┆ ⇝ .cektt
+┆ ⇝ .cektt 🅛
 ┆ ⇝ .coba
 ┆ ⇝ .confess 🅛 🅟🅡
 ┆ ⇝ .dare
 ┆ ⇝ .dimana
-┆ ⇝ .dimanakah
+┆ ⇝ .dimanakah 🅛
 ┆ ⇝ .fakechat 🅛
 ┆ ⇝ .fuckmylife
 ┆ ⇝ .gachabini
@@ -290,35 +290,35 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .jodoh 🅛 🅖
 ┆ ⇝ .jomok 🅛
 ┆ ⇝ .kapan
-┆ ⇝ .kapankah
+┆ ⇝ .kapankah 🅛
 ┆ ⇝ .kematian
-┆ ⇝ .kerang
+┆ ⇝ .kerang 🅛
+┆ ⇝ .khodam 🅛
 ┆ ⇝ .lifefact 🅛
 ┆ ⇝ .lupakan 🅛
 ┆ ⇝ .mengapa
 ┆ ⇝ .mimpi 🅛
 ┆ ⇝ .mimpi2 🅛
 ┆ ⇝ .morse
-┆ ⇝ .moveon
+┆ ⇝ .moveon 🅛
+┆ ⇝ .nembak 🅛 🅖
 ┆ ⇝ .pakustad 🅛
 ┆ ⇝ .puisi
 ┆ ⇝ .putus 🅖
 ┆ ⇝ .ramal
 ┆ ⇝ .rate
-┆ ⇝ .renungan 🅛
+┆ ⇝ .renungan
 ┆ ⇝ .sapa 🅖
 ┆ ⇝ .seberapagila
 ┆ ⇝ .senja
 ┆ ⇝ .sertifikatlemot
-┆ ⇝ .simi
 ┆ ⇝ .simi2 🅛
-┆ ⇝ .sipaling 🅖
+┆ ⇝ .sipaling 🅛 🅖
 ┆ ⇝ .soulmatch 🅛
 ┆ ⇝ .sulap 🅐 🅖
 ┆ ⇝ .suratcinta
 ┆ ⇝ .tarot 🅛
-┆ ⇝ .tebakumur
-┆ ⇝ .tembak 🅖
+┆ ⇝ .tebakumur 🅛
 ┆ ⇝ .terima 🅖
 ┆ ⇝ .tod 🅛 🅖
 ┆ ⇝ .tolak 🅖
@@ -329,10 +329,10 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 
 ╭➤--「GAME MENU 」
 ┆ ⇝ .akinator 🅛
-┆ ⇝ .akunyt 🅖
+┆ ⇝ .akunyt 🅛 🅖
 ┆ ⇝ .angrybirds
 ┆ ⇝ .asahotak
-┆ ⇝ .attack 🅖
+┆ ⇝ .attack 🅛 🅖
 ┆ ⇝ .balap
 ┆ ⇝ .benaratausalah 🅖 🅟🅡
 ┆ ⇝ .blackjack 🅖
@@ -343,9 +343,9 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .cerdascermat 🅛 🅖
 ┆ ⇝ .checkers 🅛 🅖
 ┆ ⇝ .colorblock
-┆ ⇝ .createakun 🅖
+┆ ⇝ .createakun 🅛 🅖
 ┆ ⇝ .dino
-┆ ⇝ .dungeon 🅖
+┆ ⇝ .dungeon
 ┆ ⇝ .family100 🅖
 ┆ ⇝ .fightnaga 🅛 🅖
 ┆ ⇝ .fisht
@@ -367,14 +367,14 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .nixelgames
 ┆ ⇝ .pacman
 ┆ ⇝ .pelabuhan 🅛 🅖
-┆ ⇝ .perangsarung 🅖
-┆ ⇝ .polisi
+┆ ⇝ .perangsarung 🅛 🅖
+┆ ⇝ .polisi 🅛
 ┆ ⇝ .riddle
 ┆ ⇝ .rimuru-chess 🅖
 ┆ ⇝ .rimuru-tebakangka 🅖
 ┆ ⇝ .sambungkata 🅖
 ┆ ⇝ .siapakahaku
-┆ ⇝ .slot 🅛
+┆ ⇝ .slot
 ┆ ⇝ .slot2
 ┆ ⇝ .snake
 ┆ ⇝ .sonik
@@ -393,7 +393,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .tebakff
 ┆ ⇝ .tebakfilm
 ┆ ⇝ .tebakgambar
-┆ ⇝ .tebakgame
+┆ ⇝ .tebakgame 🅛
 ┆ ⇝ .tebakhewan
 ┆ ⇝ .tebakhp
 ┆ ⇝ .tebakjkt 🅛 🅖
@@ -410,17 +410,17 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .tebakprofesi
 ┆ ⇝ .tebakprovinsi
 ┆ ⇝ .tebaksurah
-┆ ⇝ .tebaktebakan 🅛
+┆ ⇝ .tebaktebakan
 ┆ ⇝ .tebakwarna
 ┆ ⇝ .tekateki
 ┆ ⇝ .tetris
 ┆ ⇝ .tictactoe 🅖
 ┆ ⇝ .togel 🅟🅡
 ┆ ⇝ .trivia 🅛 🅖
-┆ ⇝ .truthordare 🅖
+┆ ⇝ .truthordare 🅛 🅖
 ┆ ⇝ .ulartangga 🅖
 ┆ ⇝ .uno 🅖
-┆ ⇝ .war 🅖
+┆ ⇝ .war 🅛 🅖
 ┆ ⇝ .werewolf 🅖
 ┆ ⇝ .wwkill 🅟🅡
 ┆ ⇝ .wwprotect 🅟🅡
@@ -432,7 +432,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .aio 🅛
 ┆ ⇝ .aio2 🅛
 ┆ ⇝ .alightmotiondl 🅛
-┆ ⇝ .applemusic
+┆ ⇝ .aplmusic 🅛
 ┆ ⇝ .bilibili 🅛
 ┆ ⇝ .capcut 🅛
 ┆ ⇝ .capcutdl 🅛
@@ -447,12 +447,12 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .facebook 🅛
 ┆ ⇝ .facebookdl 🅛
 ┆ ⇝ .gdrive 🅛
-┆ ⇝ .gdrivelegacy
+┆ ⇝ .gdrivelegacy 🅛
 ┆ ⇝ .gimage 🅛
 ┆ ⇝ .gitclone 🅛
 ┆ ⇝ .githubdl 🅛
 ┆ ⇝ .igaudio 🅛
-┆ ⇝ .igdl
+┆ ⇝ .igdl 🅛
 ┆ ⇝ .igvox 🅛
 ┆ ⇝ .instagram3 🅛
 ┆ ⇝ .instagramdl 🅛
@@ -464,9 +464,6 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .pindl 🅛
 ┆ ⇝ .pindl2 🅛
 ┆ ⇝ .pixeldraindl 🅛
-┆ ⇝ .play 🅛
-┆ ⇝ .play2 🅛
-┆ ⇝ .playvid 🅛
 ┆ ⇝ .rednotedl 🅛
 ┆ ⇝ .sfile 🅛
 ┆ ⇝ .sfiledl 🅛
@@ -476,6 +473,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .spotifydl 🅛
 ┆ ⇝ .spotifyplay 🅛
 ┆ ⇝ .terabox 🅛
+┆ ⇝ .tgcrawl 🅛
 ┆ ⇝ .threaddl 🅛
 ┆ ⇝ .tiklydown 🅛
 ┆ ⇝ .tiktok 🅛
@@ -494,6 +492,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .xgust 🅛
 ┆ ⇝ .xhs 🅛
 ┆ ⇝ .yt5so 🅛
+┆ ⇝ .yta 🅛
 ┆ ⇝ .ytdirect 🅛
 ┆ ⇝ .ytmp3 🅛
 ┆ ⇝ .ytmp4 🅛
@@ -516,14 +515,13 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .applemaps 🅛
 ┆ ⇝ .applemusic
 ┆ ⇝ .bingimage 🅛
-┆ ⇝ .botsw 🅞
+┆ ⇝ .botsw 🅞 🅛
 ┆ ⇝ .brainly
 ┆ ⇝ .bstation
 ┆ ⇝ .carigrup 🅛
 ┆ ⇝ .carimusik 🅛
 ┆ ⇝ .chords
 ┆ ⇝ .clip 🅛
-┆ ⇝ .dafont 🅛
 ┆ ⇝ .douyinsearch 🅛
 ┆ ⇝ .dramabox
 ┆ ⇝ .film 🅛
@@ -531,25 +529,26 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .getmusik 🅛
 ┆ ⇝ .google
 ┆ ⇝ .googleimg
-┆ ⇝ .gsmarena
-┆ ⇝ .ikiru
+┆ ⇝ .gsm 🅛
+┆ ⇝ .ikiru 🅛
 ┆ ⇝ .imdb 🅛
-┆ ⇝ .infoloker 🅛
 ┆ ⇝ .jobstreetsearch 🅛
 ┆ ⇝ .lirik 🅛
 ┆ ⇝ .mangalist
 ┆ ⇝ .mangaread 🅛
 ┆ ⇝ .mangatoon 🅛
-┆ ⇝ .mcaddon
+┆ ⇝ .mcaddon 🅛
 ┆ ⇝ .mcaddons 🅛
 ┆ ⇝ .mcpedl 🅛
 ┆ ⇝ .meigen 🅛
 ┆ ⇝ .melolo 🅛
 ┆ ⇝ .mltour
 ┆ ⇝ .movieku 🅛
+┆ ⇝ .nerdfont
 ┆ ⇝ .nerdfont-ambil
 ┆ ⇝ .npm 🅛
 ┆ ⇝ .pap 🅛
+┆ ⇝ .pin 🅛
 ┆ ⇝ .pin2 🅛
 ┆ ⇝ .pins2 🅛
 ┆ ⇝ .pinvid 🅛
@@ -569,7 +568,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .resep 🅛
 ┆ ⇝ .searchthatsong 🅛
 ┆ ⇝ .shinigami 🅛
-┆ ⇝ .sn
+┆ ⇝ .sn 🅛
 ┆ ⇝ .soundcloud 🅛
 ┆ ⇝ .soundmeme-listnama
 ┆ ⇝ .spekhp 🅛
@@ -589,9 +588,11 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .wiki
 ┆ ⇝ .wikipedia 🅛
 ┆ ⇝ .yts 🅛
+┆ ⇝ .ytsearch 🅛
 ╰➤-------------------------------
 
 ╭➤--「STICKER MENU 」
+┆ ⇝ .animebrat 🅛
 ┆ ⇝ .anticolong 🅛
 ┆ ⇝ .attp 🅛
 ┆ ⇝ .attp2 🅛
@@ -611,7 +612,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .kannabrat 🅛
 ┆ ⇝ .linesticker 🅛
 ┆ ⇝ .megami
-┆ ⇝ .pack
+┆ ⇝ .pack 🅛
 ┆ ⇝ .pinpack 🅛
 ┆ ⇝ .qc 🅛
 ┆ ⇝ .smeme 🅛
@@ -625,34 +626,34 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .stikerv2
 ┆ ⇝ .swm 🅛
 ┆ ⇝ .telestick 🅛
-┆ ⇝ .toimg 🅛
-┆ ⇝ .tovideo 🅛
+┆ ⇝ .tomp4 🅛
 ╰➤-------------------------------
 
 ╭➤--「MEDIA MENU 」
-┆ ⇝ .bass
+┆ ⇝ .blown 🅛
 ┆ ⇝ .music
 ╰➤-------------------------------
 
 ╭➤--「AI MENU 」
-┆ ⇝ .ai 🅛
+┆ ⇝ .ai
 ┆ ⇝ .ai-leaderboard 🅛
 ┆ ⇝ .aifilter 🅛
 ┆ ⇝ .airealtime 🅛
 ┆ ⇝ .alya 🅛
 ┆ ⇝ .anime-gen 🅛
 ┆ ⇝ .animediff 🅛
-┆ ⇝ .artaai 🅛
+┆ ⇝ .arta 🅛
 ┆ ⇝ .asyntai 🅛
 ┆ ⇝ .bard 🅛
 ┆ ⇝ .character-ai 🅛
+┆ ⇝ .chatai
 ┆ ⇝ .chatdeepai 🅛
 ┆ ⇝ .claudehaiku 🅛
 ┆ ⇝ .deepseek 🅛
 ┆ ⇝ .dolphin 🅛
 ┆ ⇝ .dpsteai 🅛
 ┆ ⇝ .editimage 🅛
-┆ ⇝ .editimg2
+┆ ⇝ .editimg2 🅛
 ┆ ⇝ .elainaai 🅛
 ┆ ⇝ .faceswap 🅛
 ┆ ⇝ .feelbetter 🅛
@@ -678,12 +679,12 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .mikasa 🅛
 ┆ ⇝ .musicmaker 🅛
 ┆ ⇝ .muslimai 🅛
-┆ ⇝ .nano
+┆ ⇝ .nano 🅛
 ┆ ⇝ .nanobanana 🅛
 ┆ ⇝ .nanoedit 🅛
 ┆ ⇝ .oguri 🅛
 ┆ ⇝ .opennana 🅛
-┆ ⇝ .perplexity
+┆ ⇝ .perplexity 🅛
 ┆ ⇝ .powerbrain 🅛
 ┆ ⇝ .prabowo-ai 🅛
 ┆ ⇝ .publicai 🅛
@@ -695,7 +696,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .rimuru-blackbox
 ┆ ⇝ .rimurubanana 🅛
 ┆ ⇝ .rimurubanana2 🅛
-┆ ⇝ .simi
+┆ ⇝ .simi 🅛
 ┆ ⇝ .sologo 🅛
 ┆ ⇝ .sora2 🅛
 ┆ ⇝ .text2img 🅛
@@ -723,21 +724,21 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .add 🅐
 ┆ ⇝ .addantilink 🅐 🅖
 ┆ ⇝ .addcmdsticker
-┆ ⇝ .addlist 🅞 🅟🅡
+┆ ⇝ .addlist 🅛 🅐 🅖
 ┆ ⇝ .addtoxic 🅐 🅖
 ┆ ⇝ .admincount 🅐 🅖
 ┆ ⇝ .afk
 ┆ ⇝ .antibot 🅐 🅖
 ┆ ⇝ .anticulik 🅞 🅖
 ┆ ⇝ .anticustom 🅐 🅖
-┆ ⇝ .antidana 🅐 🅖
+┆ ⇝ .antidana 🅛 🅐 🅖
 ┆ ⇝ .antidocument 🅐 🅖
 ┆ ⇝ .antiflood 🅐 🅖
-┆ ⇝ .antihidetag 🅐 🅖
+┆ ⇝ .antihidetag 🅛 🅐 🅖
 ┆ ⇝ .antijudol 🅐 🅖
 ┆ ⇝ .antilink 🅐 🅖
 ┆ ⇝ .antilinkall 🅐 🅖
-┆ ⇝ .antilinkch 🅐 🅖
+┆ ⇝ .antilinkch 🅛 🅐 🅖
 ┆ ⇝ .antilinkgc 🅐 🅖
 ┆ ⇝ .antilinkkick 🅐 🅖
 ┆ ⇝ .antimedia 🅐 🅖
@@ -749,23 +750,23 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .antitagsw 🅐 🅖
 ┆ ⇝ .antitoxic 🅐 🅖
 ┆ ⇝ .antivirtex 🅐 🅖
-┆ ⇝ .autoai 🅖
 ┆ ⇝ .autodl 🅐 🅖
 ┆ ⇝ .autoforward 🅐 🅖
 ┆ ⇝ .automedia 🅐 🅖
 ┆ ⇝ .autoreply
 ┆ ⇝ .autosambut 🅞 🅖
 ┆ ⇝ .autosticker 🅐 🅖
-┆ ⇝ .banchat 🅞
-┆ ⇝ .botmode 🅞
+┆ ⇝ .banchat 🅞 🅖
+┆ ⇝ .botmode 🅐 🅖
+┆ ⇝ .buka 🅐 🅖
 ┆ ⇝ .cekabsen 🅖
-┆ ⇝ .cekasalmember 🅖
-┆ ⇝ .cekexpired 🅖
-┆ ⇝ .cekidgc 🅞
+┆ ⇝ .cekasalmember 🅛 🅖
+┆ ⇝ .cekexpired 🅛 🅖
+┆ ⇝ .cekidgc
 ┆ ⇝ .cekonline 🅛 🅖
 ┆ ⇝ .cekonlyadmin 🅖
 ┆ ⇝ .checksewa 🅖
-┆ ⇝ .clearchat 🅞
+┆ ⇝ .clearchat 🅐 🅖
 ┆ ⇝ .close 🅐 🅖
 ┆ ⇝ .delantilink 🅐 🅖
 ┆ ⇝ .delete 🅐 🅖
@@ -774,7 +775,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .deltoxic 🅐 🅖
 ┆ ⇝ .demote 🅐 🅖
 ┆ ⇝ .game 🅐 🅖
-┆ ⇝ .gc 🅐
+┆ ⇝ .gc 🅛 🅐
 ┆ ⇝ .getpp
 ┆ ⇝ .getppgc 🅛 🅖
 ┆ ⇝ .giveaway
@@ -783,18 +784,18 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .groupsecurity 🅐 🅖
 ┆ ⇝ .groupstats 🅖
 ┆ ⇝ .hapusabsen 🅐 🅖
-┆ ⇝ .hidetag 🅐 🅖
+┆ ⇝ .hidetag 🅛 🅐 🅖
 ┆ ⇝ .hidetag2 🅐 🅖
 ┆ ⇝ .ht 🅞 🅐 🅖
 ┆ ⇝ .htpremium 🅐 🅖
-┆ ⇝ .infogc 🅖
+┆ ⇝ .infogc 🅛 🅖
 ┆ ⇝ .intro 🅖
 ┆ ⇝ .jadwalgroup 🅐 🅖
 ┆ ⇝ .kick 🅐 🅖
 ┆ ⇝ .kickall 🅐 🅖
 ┆ ⇝ .linkgc 🅐 🅖
-┆ ⇝ .linkgrup 🅖
-┆ ⇝ .listadmin
+┆ ⇝ .linkgrup 🅛 🅖
+┆ ⇝ .listadmin 🅖
 ┆ ⇝ .listafk
 ┆ ⇝ .listantilink 🅐 🅖
 ┆ ⇝ .listmember 🅖
@@ -812,11 +813,12 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .notifpromote 🅖
 ┆ ⇝ .notifsholat 🅖
 ┆ ⇝ .notiftidur
+┆ ⇝ .oautosambut 🅞 🅖
 ┆ ⇝ .ocgc 🅐 🅖
-┆ ⇝ .open 🅖
-┆ ⇝ .opentime 🅐 🅖
-┆ ⇝ .pinchat 🅞
+┆ ⇝ .opentime 🅛 🅐 🅖
+┆ ⇝ .pinchat 🅐 🅖
 ┆ ⇝ .poll 🅛 🅖
+┆ ⇝ .polling 🅛 🅖
 ┆ ⇝ .promote 🅐 🅖
 ┆ ⇝ .publicthisgc 🅞 🅖
 ┆ ⇝ .randomtag 🅛 🅖
@@ -829,10 +831,9 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .risetsider 🅐 🅖
 ┆ ⇝ .rpg 🅐 🅖
 ┆ ⇝ .rulesgrup 🅖
-┆ ⇝ .rvo 🅛
 ┆ ⇝ .selfthisgc 🅞 🅖
 ┆ ⇝ .setantilinkkick 🅐 🅖
-┆ ⇝ .setbye 🅐 🅖
+┆ ⇝ .setbye 🅛 🅐 🅖
 ┆ ⇝ .setdeskgc 🅐 🅖
 ┆ ⇝ .setgoodbye 🅐 🅖
 ┆ ⇝ .setintro 🅐 🅖
@@ -842,17 +843,17 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .setwelcome 🅐 🅖
 ┆ ⇝ .sider 🅐 🅖
 ┆ ⇝ .slowmode 🅐 🅖
-┆ ⇝ .spamtag 🅐 🅖
+┆ ⇝ .spamtag 🅛 🅐 🅖
 ┆ ⇝ .swapadmin 🅞 🅖
-┆ ⇝ .swgc 🅞
-┆ ⇝ .tagadmin 🅖
+┆ ⇝ .swgc 🅞 🅛
+┆ ⇝ .tagadmin 🅛 🅖
 ┆ ⇝ .tagall 🅐 🅖
 ┆ ⇝ .tam 🅖
 ┆ ⇝ .topchat 🅖
 ┆ ⇝ .totag 🅐 🅖
-┆ ⇝ .totalchat 🅖
-┆ ⇝ .totalpesan 🅖
-┆ ⇝ .tutupjam 🅐 🅖
+┆ ⇝ .totalchat 🅛 🅖
+┆ ⇝ .totalpesan 🅛 🅖
+┆ ⇝ .tutupjam 🅛 🅐 🅖
 ┆ ⇝ .unmute 🅐 🅖
 ┆ ⇝ .unmutegc 🅐 🅖
 ┆ ⇝ .unmutemember 🅐 🅖
@@ -898,37 +899,35 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .bmkggempa
 ┆ ⇝ .buildml 🅛
 ┆ ⇝ .callingcode 🅛
-┆ ⇝ .ceksn
+┆ ⇝ .ceksn 🅛
+┆ ⇝ .cping
 ┆ ⇝ .fiturpremium
 ┆ ⇝ .gag 🅛
 ┆ ⇝ .gag2 🅛
 ┆ ⇝ .gag2watch 🅛
 ┆ ⇝ .gempa
-┆ ⇝ .gunungapi
+┆ ⇝ .gunungapi 🅛
 ┆ ⇝ .harilibur 🅛
 ┆ ⇝ .hok 🅛
 ┆ ⇝ .howmuchenergy
-┆ ⇝ .infogempa
+┆ ⇝ .infogempa 🅛
 ┆ ⇝ .infotourney 🅛
 ┆ ⇝ .jadwalbola
 ┆ ⇝ .landsat 🅛
-┆ ⇝ .lapor
-┆ ⇝ .livescore 🅛
-┆ ⇝ .market 🅛
-┆ ⇝ .misi 🅖
-┆ ⇝ .ml 🅛
-┆ ⇝ .newup
-┆ ⇝ .runtime
-┆ ⇝ .sc
-┆ ⇝ .totalfitur
-┆ ⇝ .totalfitur2
-┆ ⇝ .totalmenu 🅛
-┆ ⇝ .tqto
-┆ ⇝ .whatrolethis
-┆ ⇝ .wwchar 🅛
-┆ ⇝ .cping
+┆ ⇝ .lapor 🅛
 ┆ ⇝ .listallcase
 ┆ ⇝ .listallplugin
+┆ ⇝ .livescore 🅛
+┆ ⇝ .market 🅛
+┆ ⇝ .misi 🅛 🅖
+┆ ⇝ .ml 🅛
+┆ ⇝ .newup 🅛
+┆ ⇝ .runtime 🅛
+┆ ⇝ .totalfitur2
+┆ ⇝ .totalmenu 🅛
+┆ ⇝ .tqto 🅛
+┆ ⇝ .whatrolethis
+┆ ⇝ .wwchar 🅛
 ╰➤-------------------------------
 
 ╭➤--「CEK MENU 」
@@ -938,7 +937,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .cekcantik
 ┆ ⇝ .cekcreative
 ┆ ⇝ .cekcupu
-┆ ⇝ .cekfemboy 🅛
+┆ ⇝ .cekfemboy
 ┆ ⇝ .cekgabut
 ┆ ⇝ .cekgacha
 ┆ ⇝ .cekgamer
@@ -997,14 +996,14 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .buyenergi
 ┆ ⇝ .buyfitur
 ┆ ⇝ .daftar
-┆ ⇝ .daily
 ┆ ⇝ .energi
 ┆ ⇝ .exp
+┆ ⇝ .harian
 ┆ ⇝ .hastag
 ┆ ⇝ .koin
 ┆ ⇝ .level
 ┆ ⇝ .levelup
-┆ ⇝ .limit 🅞
+┆ ⇝ .limit 🅛
 ┆ ⇝ .listdaftar 🅞
 ┆ ⇝ .profile
 ┆ ⇝ .referal
@@ -1073,7 +1072,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .igstory 🅛
 ┆ ⇝ .igstoryimg 🅛
 ┆ ⇝ .img2ios 🅛
-┆ ⇝ .iqc
+┆ ⇝ .iqc 🅛
 ┆ ⇝ .iqc2 🅛
 ┆ ⇝ .iqc5 🅛
 ┆ ⇝ .iqcpink 🅛
@@ -1111,7 +1110,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .lahelu 🅛
 ┆ ⇝ .loli 🅛
 ┆ ⇝ .meme
-┆ ⇝ .memespongbob
+┆ ⇝ .memespongbob 🅛
 ┆ ⇝ .papayang 🅛
 ┆ ⇝ .ppcouple 🅛 🅖
 ┆ ⇝ .ppcp 🅛
@@ -1126,16 +1125,16 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .cekprem 🅟
 ┆ ⇝ .converter 🅟 🅛
 ┆ ⇝ .ewe 🅟
-┆ ⇝ .ewepaksa 🅟 🅖
-┆ ⇝ .fstik 🅟
+┆ ⇝ .ewepaksa 🅟 🅛 🅖
+┆ ⇝ .fstik 🅟 🅛
 ┆ ⇝ .getcontact 🅟 🅛
 ┆ ⇝ .gpt2image 🅟 🅛
 ┆ ⇝ .hdvid 🅟 🅛
 ┆ ⇝ .img2vid 🅟 🅛
 ┆ ⇝ .kasedaiki 🅟 🅛
-┆ ⇝ .listpanel 🅟
+┆ ⇝ .listpanel 🅟 🅛
 ┆ ⇝ .mp4dl 🅟 🅛
-┆ ⇝ .msgch 🅞 🅟
+┆ ⇝ .msgch 🅞 🅟 🅛
 ┆ ⇝ .nanobananapro 🅟 🅛
 ┆ ⇝ .nekopoi 🅟 🅛
 ┆ ⇝ .numbgen 🅟
@@ -1168,110 +1167,14 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .stopjpmbasic 🅞
 ╰➤-------------------------------
 
-╭➤--「MAKER MENU 」
-┆ ⇝ .appmaker 🅛
-┆ ⇝ .bratspongebob
-┆ ⇝ .carbonlocal 🅛
-┆ ⇝ .cewekbrat 🅛
-┆ ⇝ .cinematic
-┆ ⇝ .codesnap 🅛
-┆ ⇝ .fake-ngl 🅛
-┆ ⇝ .fakebca
-┆ ⇝ .fakeboard 🅛
-┆ ⇝ .fakebook 🅛
-┆ ⇝ .fakechannel 🅛
-┆ ⇝ .fakeff 🅛
-┆ ⇝ .fakeff3 🅛
-┆ ⇝ .fakegroup 🅛
-┆ ⇝ .fakegroupv2 🅛
-┆ ⇝ .fakeig 🅛
-┆ ⇝ .fakeigstory 🅛
-┆ ⇝ .fakeml 🅛
-┆ ⇝ .fakeml2 🅛
-┆ ⇝ .fakenote 🅛
-┆ ⇝ .fakenotifwa 🅛
-┆ ⇝ .fakestory 🅛
-┆ ⇝ .faketg 🅛
-┆ ⇝ .faketiktok
-┆ ⇝ .fakett 🅛
-┆ ⇝ .faketweet 🅛
-┆ ⇝ .fakewa 🅛
-┆ ⇝ .fakewafat 🅛
-┆ ⇝ .fdc 🅛
-┆ ⇝ .hangingpolaroid
-┆ ⇝ .hotline 🅛
-┆ ⇝ .igqc 🅛
-┆ ⇝ .iqc
-┆ ⇝ .iqc2 🅛
-┆ ⇝ .iqc3 🅛
-┆ ⇝ .iqc4 🅛
-┆ ⇝ .iqcv3 🅛
-┆ ⇝ .jail 🅛
-┆ ⇝ .jarvis 🅛
-┆ ⇝ .lobbyff 🅛
-┆ ⇝ .logo-3d
-┆ ⇝ .logo-glow
-┆ ⇝ .logo-gold
-┆ ⇝ .logo-metal
-┆ ⇝ .musiccard 🅛
-┆ ⇝ .pinkgreen 🅛
-┆ ⇝ .quotecard 🅛
-┆ ⇝ .quotephoto 🅛
-┆ ⇝ .sertifikatcinta
-┆ ⇝ .sertifikatnasa 🅛
-┆ ⇝ .sertiftolol 🅛
-┆ ⇝ .textlogo 🅛
-┆ ⇝ .toblonde 🅛
-┆ ⇝ .ttp 🅛
-┆ ⇝ .wanted 🅛
-┆ ⇝ .wasted 🅛
-┆ ⇝ .wmp1 🅛
-┆ ⇝ .wmp2 🅛
-┆ ⇝ .xterm-maker-edit 🅛
-╰➤-------------------------------
-
-╭➤--「INTERNET MENU 」
-┆ ⇝ .apkmirror 🅛
-┆ ⇝ .artinama
-┆ ⇝ .doa 🅛
-┆ ⇝ .dongeng 🅛
-┆ ⇝ .fdroid 🅛
-┆ ⇝ .fetch
-┆ ⇝ .gimg 🅛
-┆ ⇝ .githubtrend
-┆ ⇝ .infoloker 🅛
-┆ ⇝ .iplookup
-┆ ⇝ .kbbi 🅛
-┆ ⇝ .lyrics 🅛
-┆ ⇝ .mangga-pop
-┆ ⇝ .misteri
-┆ ⇝ .mltour
-┆ ⇝ .pinterestvideo 🅛
-┆ ⇝ .pixiv 🅛
-┆ ⇝ .playstore
-┆ ⇝ .renungan 🅛
-┆ ⇝ .ringtone 🅛
-┆ ⇝ .roboguru 🅛
-┆ ⇝ .rrsearch
-┆ ⇝ .surah
-┆ ⇝ .tafsir
-┆ ⇝ .tgram 🅛
-┆ ⇝ .toproblox
-┆ ⇝ .uhdpaper 🅛
-┆ ⇝ .wallpaper 🅛
-┆ ⇝ .wallsearch 🅛
-┆ ⇝ .worldtime
-╰➤-------------------------------
-
 ╭➤--「ANIME MENU 」
 ┆ ⇝ .akira 🅛
 ┆ ⇝ .anichin 🅛
 ┆ ⇝ .anilist
-┆ ⇝ .anime-waifu 🅛
 ┆ ⇝ .animedate 🅛 🅖
 ┆ ⇝ .animedl 🅛
 ┆ ⇝ .animeimgsearch
-┆ ⇝ .animeinfo
+┆ ⇝ .animeinfo 🅛
 ┆ ⇝ .animelatest 🅛
 ┆ ⇝ .animequotes
 ┆ ⇝ .animereco 🅛 🅖
@@ -1284,14 +1187,13 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .autoanimewinbu 🅞
 ┆ ⇝ .bluearchive 🅛
 ┆ ⇝ .character 🅛 🅖
-┆ ⇝ .eba
+┆ ⇝ .eba 🅛
 ┆ ⇝ .fotorandom002
-┆ ⇝ .komikindo
+┆ ⇝ .komikindo 🅛
 ┆ ⇝ .konachan 🅛
 ┆ ⇝ .kusonime 🅛
-┆ ⇝ .loli 🅛
 ┆ ⇝ .manga 🅛
-┆ ⇝ .mobinime
+┆ ⇝ .mobinime 🅛
 ┆ ⇝ .mywaifu 🅛
 ┆ ⇝ .rekom-anime
 ┆ ⇝ .shinigamidetail 🅛
@@ -1340,171 +1242,107 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ╰➤-------------------------------
 
 ╭➤--「CONVERT MENU 」
-┆ ⇝ .audiofx 🅛
-┆ ⇝ .bass
+┆ ⇝ .bass 🅛
+┆ ⇝ .bassboost 🅛
 ╰➤-------------------------------
 
 ╭➤--「DISCORD MENU 」
 ┆ ⇝ .dtoggle 🅞
 ╰➤-------------------------------
 
-╭➤--「NSFW MENU 」
-┆ ⇝ .nekodl 🅛
+╭➤--「INTERNET MENU 」
+┆ ⇝ .apkmirror 🅛
+┆ ⇝ .doa 🅛
+┆ ⇝ .dongeng 🅛
+┆ ⇝ .fdroid 🅛
+┆ ⇝ .fetch 🅛
+┆ ⇝ .gimg 🅛
+┆ ⇝ .githubtrend
+┆ ⇝ .infoloker 🅛
+┆ ⇝ .iplookup
+┆ ⇝ .kbbi 🅛
+┆ ⇝ .lyrics
+┆ ⇝ .mangga-pop
+┆ ⇝ .misteri
+┆ ⇝ .nasihat 🅛
+┆ ⇝ .pinterestvideo 🅛
+┆ ⇝ .ringtone 🅛
+┆ ⇝ .roboguru 🅛
+┆ ⇝ .rrsearch 🅛
+┆ ⇝ .surah
+┆ ⇝ .uhdpaper 🅛
+┆ ⇝ .wallcraft 🅛
+┆ ⇝ .wallsearch 🅛
 ╰➤-------------------------------
 
-╭➤--「ELAINA MENU 」
-┆ ⇝ .blurface 🅛
-┆ ⇝ .chatdeepai 🅛
-┆ ⇝ .fakediscord 🅛
-┆ ⇝ .photooxy 🅛
-┆ ⇝ .tiklydown 🅛
-╰➤-------------------------------
-
-╭➤--「RPG MENU 」
-┆ ⇝ .7eleven
-┆ ⇝ .achievement
-┆ ⇝ .adventure 🅛
-┆ ⇝ .airdrop 🅖
-┆ ⇝ .akuntt
-┆ ⇝ .alchemy 🅛
-┆ ⇝ .arena 🅛 🅖
-┆ ⇝ .atm 🅖
-┆ ⇝ .bank
-┆ ⇝ .bankcek 🅖
-┆ ⇝ .beg
-┆ ⇝ .berburu 🅛
-┆ ⇝ .berdagang 🅖
-┆ ⇝ .berkebun 🅖
-┆ ⇝ .berladang 🅛
-┆ ⇝ .blacksmith 🅛
-┆ ⇝ .boss 🅛
-┆ ⇝ .bossbattle 🅖
-┆ ⇝ .breeding 🅛 🅖
-┆ ⇝ .bunuh 🅛
-┆ ⇝ .buy 🅖
-┆ ⇝ .buykoin
-┆ ⇝ .cafemenu 🅛
-┆ ⇝ .casino 🅛
-┆ ⇝ .ceklvl
-┆ ⇝ .challenge
-┆ ⇝ .claim
-┆ ⇝ .coinflip 🅛
-┆ ⇝ .collect 🅖
-┆ ⇝ .cook
-┆ ⇝ .cooking 🅛
-┆ ⇝ .craft
-┆ ⇝ .creatett
-┆ ⇝ .crime 🅛
-┆ ⇝ .daily
-┆ ⇝ .dice 🅛
-┆ ⇝ .divorce
-┆ ⇝ .duel 🅛 🅖
-┆ ⇝ .dungeon 🅖
-┆ ⇝ .enchant 🅛
-┆ ⇝ .expedition
-┆ ⇝ .expoint
-┆ ⇝ .fightphonix 🅛 🅖
-┆ ⇝ .fishing 🅛
-┆ ⇝ .freelance
-┆ ⇝ .freelimit 🅖
-┆ ⇝ .gacha 🅛
-┆ ⇝ .gajian 🅖
-┆ ⇝ .garden
-┆ ⇝ .gift
-┆ ⇝ .grab
-┆ ⇝ .guild
-┆ ⇝ .heal
-┆ ⇝ .hero
-┆ ⇝ .hourly
-┆ ⇝ .hunt 🅛
-┆ ⇝ .inventory
-┆ ⇝ .jual 🅛
-┆ ⇝ .jualan
-┆ ⇝ .kandang 🅖
-┆ ⇝ .karung 🅖
-┆ ⇝ .kerja 🅖
-┆ ⇝ .koboy
-┆ ⇝ .korupsi 🅖
-┆ ⇝ .kurir
-┆ ⇝ .lb 🅖
-┆ ⇝ .leveluprpg
-┆ ⇝ .livett
-┆ ⇝ .lottery 🅛
-┆ ⇝ .maling 🅛
-┆ ⇝ .mancing 🅖
-┆ ⇝ .marry 🅖
-┆ ⇝ .masak 🅖
-┆ ⇝ .meditation
-┆ ⇝ .membunuh 🅖
-┆ ⇝ .merampok 🅖
-┆ ⇝ .merchant
-┆ ⇝ .minecraftbattle 🅖
-┆ ⇝ .mining 🅛
-┆ ⇝ .monthly 🅖
-┆ ⇝ .mulai
-┆ ⇝ .mulung 🅛
-┆ ⇝ .nabung
-┆ ⇝ .nambalban
-┆ ⇝ .ngamen
-┆ ⇝ .ngemis
-┆ ⇝ .ngojek 🅛
-┆ ⇝ .nulis 🅛
-┆ ⇝ .nyapu
-┆ ⇝ .open 🅖
-┆ ⇝ .parkir
-┆ ⇝ .pasar 🅖
-┆ ⇝ .penjara 🅖
-┆ ⇝ .pet
-┆ ⇝ .petshop
-┆ ⇝ .quest
-┆ ⇝ .ramadhan
-┆ ⇝ .ramuan 🅛 🅖
-┆ ⇝ .reedem
-┆ ⇝ .resetbansos 🅞
-┆ ⇝ .rob 🅛 🅖
-┆ ⇝ .roket 🅖
-┆ ⇝ .sawer 🅖
-┆ ⇝ .sellall
-┆ ⇝ .shop
-┆ ⇝ .simulator
-┆ ⇝ .skill
-┆ ⇝ .slot 🅛
-┆ ⇝ .slotui 🅛
-┆ ⇝ .stamina
-┆ ⇝ .steal 🅛
-┆ ⇝ .streamer
-┆ ⇝ .survival 🅖
-┆ ⇝ .tarik 🅖
-┆ ⇝ .taxy 🅖
-┆ ⇝ .tembak 🅖
-┆ ⇝ .tembak2 🅖
-┆ ⇝ .training 🅛
-┆ ⇝ .transfer 🅖
-┆ ⇝ .treasure 🅛
-┆ ⇝ .upgrade
-┆ ⇝ .use
-┆ ⇝ .weekly
-┆ ⇝ .woodcut 🅛
-┆ ⇝ .work
+╭➤--「MAKER MENU 」
+┆ ⇝ .bratspongebob 🅛
+┆ ⇝ .carbonlocal 🅛
+┆ ⇝ .cewekbrat 🅛
+┆ ⇝ .cinematic
+┆ ⇝ .fake-ngl 🅛
+┆ ⇝ .fakebca
+┆ ⇝ .fakeboard 🅛
+┆ ⇝ .fakebook 🅛
+┆ ⇝ .fakechannel 🅛
+┆ ⇝ .fakeff3 🅛
+┆ ⇝ .fakegroup 🅛
+┆ ⇝ .fakegroupv2 🅛
+┆ ⇝ .fakeig 🅛
+┆ ⇝ .fakeigstory 🅛
+┆ ⇝ .fakeml2 🅛
+┆ ⇝ .fakenote 🅛
+┆ ⇝ .faketg 🅛
+┆ ⇝ .faketiktok
+┆ ⇝ .fakett 🅛
+┆ ⇝ .faketweet 🅛
+┆ ⇝ .fakewafat 🅛
+┆ ⇝ .fdc 🅛
+┆ ⇝ .fw 🅛
+┆ ⇝ .hangingpolaroid
+┆ ⇝ .hotline 🅛
+┆ ⇝ .igqc 🅛
+┆ ⇝ .iqc3 🅛
+┆ ⇝ .iqc4 🅛
+┆ ⇝ .iqcbat 🅛
+┆ ⇝ .iqctime 🅛
+┆ ⇝ .iqcv3 🅛
+┆ ⇝ .jail 🅛
+┆ ⇝ .jarvis 🅛
+┆ ⇝ .lobbyff 🅛
+┆ ⇝ .logo-3d
+┆ ⇝ .logo-glow
+┆ ⇝ .logo-gold
+┆ ⇝ .logo-metal
+┆ ⇝ .musiccard 🅛
+┆ ⇝ .pinkgreen 🅛
+┆ ⇝ .quotecard 🅛
+┆ ⇝ .quotephoto 🅛
+┆ ⇝ .sertifikatcinta
+┆ ⇝ .sertifikatnasa 🅛
+┆ ⇝ .sertiftolol 🅛
+┆ ⇝ .textlogo 🅛
+┆ ⇝ .toblonde 🅛
+┆ ⇝ .ttp 🅛
+┆ ⇝ .wanted 🅛
+┆ ⇝ .wasted 🅛
+┆ ⇝ .web2apk 🅛
+┆ ⇝ .wmp1 🅛
+┆ ⇝ .wmp2 🅛
+┆ ⇝ .xterm-maker-edit 🅛
 ╰➤-------------------------------
 
 ╭➤--「MUSIC MENU 」
+┆ ⇝ .musik2 🅛
 ┆ ⇝ .play-zero 🅛 🅖
-┆ ⇝ .play2 🅛
 ┆ ⇝ .play3 🅛
 ┆ ⇝ .playncs 🅛
 ┆ ⇝ .sad 🅛
 ┆ ⇝ .spotivio 🅛
 ╰➤-------------------------------
 
-╭➤--「VPS MENU 」
-┆ ⇝ .cekvps
-┆ ⇝ .createvps
-┆ ⇝ .delvps
-┆ ⇝ .linode2gb 🅞
-┆ ⇝ .listvps
-┆ ⇝ .sisavps
-┆ ⇝ .turnon
+╭➤--「NSFW MENU 」
+┆ ⇝ .nekodl 🅛
 ╰➤-------------------------------
 
 ╭➤--「PRIMBON MENU 」
@@ -1519,18 +1357,143 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ╰➤-------------------------------
 
 ╭➤--「QUOTES MENU 」
-┆ ⇝ .bacot
-┆ ⇝ .dare
+┆ ⇝ .bacot 🅛
 ┆ ⇝ .katakata
-┆ ⇝ .murothal
+┆ ⇝ .murothal 🅛
 ┆ ⇝ .pantun 🅛
-┆ ⇝ .pantun2
-┆ ⇝ .q-islam
+┆ ⇝ .pantun2 🅛
+┆ ⇝ .q-islam 🅛
 ┆ ⇝ .quotebucin 🅛
 ┆ ⇝ .quotefilsuf 🅛
 ┆ ⇝ .quotetokoh 🅛
 ┆ ⇝ .sadboy
-┆ ⇝ .truth
+╰➤-------------------------------
+
+╭➤--「RPG MENU 」
+┆ ⇝ .7eleven 🅛
+┆ ⇝ .achievement
+┆ ⇝ .adventure 🅛
+┆ ⇝ .airdrop 🅛 🅖
+┆ ⇝ .akuntt 🅛
+┆ ⇝ .alchemy 🅛
+┆ ⇝ .arena 🅛 🅖
+┆ ⇝ .atm 🅛 🅖
+┆ ⇝ .author
+┆ ⇝ .bank
+┆ ⇝ .bankcek 🅛 🅖
+┆ ⇝ .beg
+┆ ⇝ .berburu 🅛
+┆ ⇝ .berdagang 🅛 🅖
+┆ ⇝ .berkebun 🅛 🅖
+┆ ⇝ .berladang 🅛
+┆ ⇝ .blacksmith 🅛
+┆ ⇝ .boss 🅛
+┆ ⇝ .bossbattle 🅛 🅖
+┆ ⇝ .breeding 🅛 🅖
+┆ ⇝ .bunuh 🅛
+┆ ⇝ .buy 🅛 🅖
+┆ ⇝ .buykoin
+┆ ⇝ .cafemenu 🅛
+┆ ⇝ .casino 🅛
+┆ ⇝ .ceklvl 🅛
+┆ ⇝ .challenge
+┆ ⇝ .claim 🅛
+┆ ⇝ .coinflip 🅛
+┆ ⇝ .collect 🅛 🅖
+┆ ⇝ .cook
+┆ ⇝ .cooking 🅛
+┆ ⇝ .craft
+┆ ⇝ .creatett 🅛
+┆ ⇝ .crime 🅛
+┆ ⇝ .daily
+┆ ⇝ .dice 🅛
+┆ ⇝ .divorce
+┆ ⇝ .duel 🅛 🅖
+┆ ⇝ .enchant 🅛
+┆ ⇝ .expedition
+┆ ⇝ .expoint 🅛
+┆ ⇝ .fightphonix 🅛 🅖
+┆ ⇝ .fishing 🅛
+┆ ⇝ .freelance
+┆ ⇝ .freelimit 🅛 🅖
+┆ ⇝ .gacha 🅛
+┆ ⇝ .gajian 🅛 🅖
+┆ ⇝ .garden
+┆ ⇝ .gift
+┆ ⇝ .grab 🅛
+┆ ⇝ .guild
+┆ ⇝ .heal
+┆ ⇝ .hero 🅛
+┆ ⇝ .hourly
+┆ ⇝ .hunt 🅛
+┆ ⇝ .inventory
+┆ ⇝ .jual 🅛
+┆ ⇝ .jualan
+┆ ⇝ .kandang 🅛 🅖
+┆ ⇝ .karung 🅛 🅖
+┆ ⇝ .kerja 🅛 🅖
+┆ ⇝ .koboy 🅛
+┆ ⇝ .korupsi 🅛 🅖
+┆ ⇝ .kurir
+┆ ⇝ .lb 🅛 🅖
+┆ ⇝ .leveluprpg
+┆ ⇝ .livett 🅛
+┆ ⇝ .lottery 🅛
+┆ ⇝ .maling 🅛
+┆ ⇝ .mancing 🅛 🅖
+┆ ⇝ .marry 🅖
+┆ ⇝ .masak 🅛 🅖
+┆ ⇝ .meditation
+┆ ⇝ .membunuh 🅛 🅖
+┆ ⇝ .merampok 🅛 🅖
+┆ ⇝ .merchant
+┆ ⇝ .minecraftbattle 🅛 🅖
+┆ ⇝ .mining 🅛
+┆ ⇝ .monthly 🅛 🅖
+┆ ⇝ .mulai
+┆ ⇝ .mulung 🅛
+┆ ⇝ .nabung 🅛
+┆ ⇝ .nambalban
+┆ ⇝ .ngamen
+┆ ⇝ .ngemis
+┆ ⇝ .ngojek 🅛
+┆ ⇝ .nyapu
+┆ ⇝ .open 🅖
+┆ ⇝ .parkir
+┆ ⇝ .pasar 🅛 🅖
+┆ ⇝ .penjara 🅛 🅖
+┆ ⇝ .pet
+┆ ⇝ .petshop
+┆ ⇝ .quest
+┆ ⇝ .ramadhan
+┆ ⇝ .ramuan 🅛 🅖
+┆ ⇝ .reedem 🅛
+┆ ⇝ .resetbansos 🅞 🅛
+┆ ⇝ .rob 🅛 🅖
+┆ ⇝ .roket 🅛 🅖
+┆ ⇝ .sawer 🅛 🅖
+┆ ⇝ .sellall
+┆ ⇝ .shop
+┆ ⇝ .simulator 🅛
+┆ ⇝ .skill 🅛
+┆ ⇝ .slotrpg 🅛
+┆ ⇝ .slotui 🅛
+┆ ⇝ .stamina
+┆ ⇝ .steal 🅛
+┆ ⇝ .streamer
+┆ ⇝ .survival 🅛 🅖
+┆ ⇝ .tarik 🅛 🅖
+┆ ⇝ .taxy 🅛 🅖
+┆ ⇝ .tembak 🅖
+┆ ⇝ .tembak2 🅖
+┆ ⇝ .training 🅛
+┆ ⇝ .transfer 🅖
+┆ ⇝ .treasure 🅛
+┆ ⇝ .upgrade 🅛
+┆ ⇝ .use
+┆ ⇝ .weekly
+┆ ⇝ .woodcut 🅛
+┆ ⇝ .work
 ╰➤-------------------------------
 
 ╭➤--「STALKER MENU 」
@@ -1539,8 +1502,9 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .daftartiktok 🅛
 ┆ ⇝ .discordstalk 🅛
 ┆ ⇝ .ffstalk 🅛
+┆ ⇝ .freefireid 🅛
 ┆ ⇝ .genshinstalk 🅛
-┆ ⇝ .ghstalk
+┆ ⇝ .ghstalk 🅛
 ┆ ⇝ .githubstalk 🅛
 ┆ ⇝ .igstalk 🅛
 ┆ ⇝ .npmstalk 🅛
@@ -1560,11 +1524,22 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .holotts 🅛
 ┆ ⇝ .ondoku 🅛
 ┆ ⇝ .tts 🅛
+┆ ⇝ .ttsanime 🅛
 ┆ ⇝ .ttselon 🅛
 ┆ ⇝ .ttseminem 🅛
 ┆ ⇝ .ttsgoku 🅛
 ┆ ⇝ .ttsmickey 🅛
 ┆ ⇝ .ttsnahida 🅛
-┆ ⇝ .ttsvoice
+┆ ⇝ .ttsvoice 🅛
+╰➤-------------------------------
+
+╭➤--「VPS MENU 」
+┆ ⇝ .cekvps
+┆ ⇝ .delvps
+┆ ⇝ .linode2gb 🅞
+┆ ⇝ .listvps
+┆ ⇝ .sisavps
+┆ ⇝ .turnon
+┆ ⇝ .vps1g1c
 ╰➤-------------------------------
 
