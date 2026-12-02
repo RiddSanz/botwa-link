@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T04:54:49.665Z",
+  "generatedAt": "2026-12-02T03:30:48.481Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
     "prefix": "."
   },
   "stats": {
-    "commands": 1416,
+    "commands": 1417,
     "categories": 36,
-    "aliases": 2901,
-    "withDescription": 1401
+    "aliases": 2903,
+    "withDescription": 1402
   },
   "categories": [
     {
@@ -46,7 +46,7 @@
       "id": "download",
       "label": "DOWNLOAD",
       "emoji": "📥",
-      "count": 67
+      "count": 68
     },
     {
       "id": "search",
@@ -7112,6 +7112,23 @@
       "usage": ".terabox <url> [nomor_file]",
       "examples": [
         ".terabox https://terabox.com/s/xxx"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "tgcrawl",
+      "aliases": [
+        "crawltg",
+        "tglink"
+      ],
+      "category": "download",
+      "description": "Tembus link bot Telegram yang nyuruh join channel/grup dulu (force-sub) sampai ketemu hasil akhirnya — media langsung dikirim, link dikirim beserta pesannya",
+      "usage": ".tgcrawl <link t.me>",
+      "examples": [
+        ".tgcrawl https://t.me/NamaBot?start=xxxx"
       ],
       "flags": {
         "limit": true
