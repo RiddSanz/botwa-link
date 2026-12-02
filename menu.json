@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:30:48.481Z",
+  "generatedAt": "2026-12-02T05:14:57.518Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
@@ -7125,7 +7125,7 @@
         "tglink"
       ],
       "category": "download",
-      "description": "Tembus link bot Telegram yang nyuruh join channel/grup dulu (force-sub) sampai ketemu hasil akhirnya — media langsung dikirim, link dikirim beserta pesannya",
+      "description": "Tembus link bot Telegram (file-store) yang nyuruh join channel/grup dulu (force-sub) sampai ketemu hasil akhirnya — rantai bot berlapis diikuti otomatis, media dikirim sebagai album, link dikirim beserta pesannya. Hasil di-cache, link yang sama berikutnya langsung kilat",
       "usage": ".tgcrawl <link t.me>",
       "examples": [
         ".tgcrawl https://t.me/NamaBot?start=xxxx"
