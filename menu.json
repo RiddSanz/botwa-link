@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T05:14:57.518Z",
+  "generatedAt": "2026-12-09T09:34:23.154Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
     "prefix": "."
   },
   "stats": {
-    "commands": 1417,
+    "commands": 1418,
     "categories": 36,
-    "aliases": 2903,
-    "withDescription": 1402
+    "aliases": 2907,
+    "withDescription": 1403
   },
   "categories": [
     {
@@ -28,7 +28,7 @@
       "id": "tools",
       "label": "TOOLS",
       "emoji": "🛠️",
-      "count": 180
+      "count": 181
     },
     {
       "id": "fun",
@@ -2154,10 +2154,28 @@
         "lacakjne"
       ],
       "category": "tools",
-      "description": "Lacak resi JNE langsung (direct, bukan aggregator)",
-      "usage": ".jne <no resi> [5 digit terakhir no penerima]",
+      "description": "Lacak resi JNE dari jne.co.id: resi + 5 digit terakhir no HP penerima, atau link hasil cekresi.jne.co.id/v/...",
+      "usage": ".jne <no resi> <5 digit terakhir no penerima> | .jne <link cekresi.jne.co.id/v/...>",
       "examples": [
-        ".jne JNE0012345678 44712"
+        ".jne 0191512400030154 44712"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "jnt",
+      "aliases": [
+        "jnttrack",
+        "lacakjnt",
+        "jntexpress"
+      ],
+      "category": "tools",
+      "description": "Lacak resi J&T Express dari jet.co.id: no resi + 4 digit terakhir no HP pengirim/penerima",
+      "usage": ".jnt <no resi> <4 digit terakhir no HP>",
+      "examples": [
+        ".jnt JY1958184204 7385"
       ],
       "flags": {
         "limit": true
@@ -6593,11 +6611,12 @@
         "doodstream",
         "dooddl",
         "playmogo",
-        "ds2play"
+        "ds2play",
+        "my3cloud"
       ],
       "category": "download",
-      "description": "Download video DoodStream / Playmogo langsung ke WhatsApp (Didukung Solusi Hybrid Auto-Split & Kompresi)",
-      "usage": ".dood <url dood / playmogo>",
+      "description": "Download video DoodStream / Playmogo / mirror-nya (my3cloud, ds2play, dll) langsung ke chat (auto-split & kompresi)",
+      "usage": ".dood <url dood / playmogo / mirror>",
       "examples": [
         ".dood https://playmogo.com/e/ltarm3qjx9tf"
       ],
@@ -11374,8 +11393,7 @@
         ".autodl on"
       ],
       "flags": {
-        "admin": true,
-        "group": true
+        "admin": true
       },
       "type": "plugin"
     },

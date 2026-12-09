@@ -190,6 +190,7 @@ const MENU = {
       "jarak",
       "jjcapcut",
       "jne",
+      "jnt",
       "kalkulatormbg",
       "kamusdaerah",
       "kirimpesangc",

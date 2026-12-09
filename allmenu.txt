@@ -5,9 +5,9 @@
 
 ✦ *Informasi Bot*
 • Nama   : Rimuru-MD
-• Fitur  : 1417 fitur
+• Fitur  : 1418 fitur
 • Versi  : 5.3.18
-• Waktu  : 12:17:04 WIB
+• Waktu  : 16:34:25 WIB
 
 ✦ *Kelebihan Bot Ini*
 • Fast response
@@ -142,6 +142,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .jarak 🅛
 ┆ ⇝ .jjcapcut
 ┆ ⇝ .jne 🅛
+┆ ⇝ .jnt 🅛
 ┆ ⇝ .kalkulatormbg 🅛
 ┆ ⇝ .kamusdaerah 🅛
 ┆ ⇝ .kirimpesangc 🅞
@@ -750,7 +751,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .antitagsw 🅐 🅖
 ┆ ⇝ .antitoxic 🅐 🅖
 ┆ ⇝ .antivirtex 🅐 🅖
-┆ ⇝ .autodl 🅐 🅖
+┆ ⇝ .autodl 🅐
 ┆ ⇝ .autoforward 🅐 🅖
 ┆ ⇝ .automedia 🅐 🅖
 ┆ ⇝ .autoreply
