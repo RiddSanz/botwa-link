@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:34:23.154Z",
+  "generatedAt": "2026-12-10T05:18:56.289Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
@@ -808,10 +808,7 @@
     },
     {
       "name": "verify",
-      "aliases": [
-        "reg",
-        "register"
-      ],
+      "aliases": [],
       "category": "main",
       "description": null,
       "usage": ".verify",
@@ -824,6 +821,7 @@
     {
       "name": "reminder",
       "aliases": [
+        "ingatkan",
         "listreminder",
         "listremind"
       ],
@@ -1369,6 +1367,7 @@
     {
       "name": "dafont",
       "aliases": [
+        "font",
         "daffont",
         "carifont"
       ],
@@ -2703,7 +2702,6 @@
     {
       "name": "qrcustom",
       "aliases": [
-        "qrcode",
         "qr"
       ],
       "category": "tools",
@@ -2806,9 +2804,7 @@
     },
     {
       "name": "remind",
-      "aliases": [
-        "ingatkan"
-      ],
+      "aliases": [],
       "category": "tools",
       "description": "Membuat pengingat otomatis dengan durasi waktu tertentu",
       "usage": ".remind <waktu> <pesan>",
@@ -3565,6 +3561,7 @@
       "name": "txt2qr",
       "aliases": [
         "texttoqr",
+        "qrcode",
         "qrcreate"
       ],
       "category": "tools",
@@ -4927,7 +4924,6 @@
     {
       "name": "tod",
       "aliases": [
-        "spin",
         "putarbotol",
         "todgame"
       ],
@@ -7175,8 +7171,7 @@
     {
       "name": "tiklydown",
       "aliases": [
-        "ttdl2",
-        "tiktokalt"
+        "ttdl2"
       ],
       "category": "download",
       "description": "Downloader TikTok alternatif",
@@ -7253,6 +7248,7 @@
       "name": "ttalt",
       "aliases": [
         "tt3",
+        "tiktokalt",
         "ttdlalt",
         "tiktok3"
       ],
@@ -8205,9 +8201,7 @@
     },
     {
       "name": "nerdfont",
-      "aliases": [
-        "font"
-      ],
+      "aliases": [],
       "category": "search",
       "description": "Cari font di DaFont",
       "usage": ".dafont <query>",
@@ -8597,6 +8591,7 @@
     {
       "name": "sn",
       "aliases": [
+        "sakura",
         "sakuranovel"
       ],
       "category": "search",
@@ -10883,9 +10878,7 @@
     },
     {
       "name": "addlist",
-      "aliases": [
-        "dellist"
-      ],
+      "aliases": [],
       "category": "group",
       "description": null,
       "usage": ".addlist",
@@ -15130,7 +15123,10 @@
     },
     {
       "name": "daftar",
-      "aliases": [],
+      "aliases": [
+        "register",
+        "reg"
+      ],
       "category": "user",
       "description": "Daftar sebagai user bot melalui sesi reply interaktif",
       "usage": ".daftar",
@@ -16820,6 +16816,7 @@
     {
       "name": "loli",
       "aliases": [
+        "waifu",
         "animeneko",
         "shinobu",
         "megumin",
@@ -16843,6 +16840,7 @@
         "bite",
         "glomp",
         "slap",
+        "kill",
         "happy",
         "rwink",
         "poke",
@@ -17754,7 +17752,6 @@
         "rem",
         "rize",
         "sagiri",
-        "sakura",
         "sasuke",
         "shina",
         "shinka",
@@ -18155,7 +18152,6 @@
       "name": "mywaifu",
       "aliases": [
         "waifuim",
-        "waifu",
         "waifus"
       ],
       "category": "anime",
@@ -21056,6 +21052,7 @@
     {
       "name": "gacha",
       "aliases": [
+        "spin",
         "pull"
       ],
       "category": "rpg",
