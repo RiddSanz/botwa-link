@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:35:40.512Z",
+  "generatedAt": "2026-12-27T16:39:33.323Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
@@ -2565,7 +2565,7 @@
       "description": "Pencarian data PDDikti: mahasiswa, prodi, PT, dan detail mahasiswa via NIM (dosen dihapus)",
       "usage": ".pddikti <nama> | .pddikti --detail <nama> | .pddikti nim <nim>",
       "examples": [
-        ".pddikti valensia wahyu\n.pddikti pt telkom\n.pddikti nim 3506250706070001"
+        ".pddikti valensia wahyu\n.pddikti pt telkom\n.pddikti nim 2613030022"
       ],
       "flags": {
         "limit": true
