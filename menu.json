@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T06:30:19.436Z",
+  "generatedAt": "2026-12-27T16:35:40.512Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
     "prefix": "."
   },
   "stats": {
-    "commands": 1418,
+    "commands": 1421,
     "categories": 36,
-    "aliases": 2907,
-    "withDescription": 1403
+    "aliases": 2914,
+    "withDescription": 1406
   },
   "categories": [
     {
@@ -28,7 +28,7 @@
       "id": "tools",
       "label": "TOOLS",
       "emoji": "🛠️",
-      "count": 181
+      "count": 182
     },
     {
       "id": "fun",
@@ -40,7 +40,7 @@
       "id": "game",
       "label": "GAME",
       "emoji": "🎯",
-      "count": 98
+      "count": 99
     },
     {
       "id": "download",
@@ -124,7 +124,7 @@
       "id": "premium",
       "label": "PREMIUM",
       "emoji": "💎",
-      "count": 34
+      "count": 35
     },
     {
       "id": "ephoto",
@@ -1353,18 +1353,6 @@
       "type": "plugin"
     },
     {
-      "name": "cuaca",
-      "aliases": [],
-      "category": "tools",
-      "description": "Cek prakiraan cuaca dari BMKG berdasarkan lokasi",
-      "usage": ".cuaca",
-      "examples": [],
-      "flags": {
-        "limit": true
-      },
-      "type": "legacy"
-    },
-    {
       "name": "dafont",
       "aliases": [
         "font",
@@ -2574,10 +2562,10 @@
         "dikti"
       ],
       "category": "tools",
-      "description": "Pencarian data PDDikti: mahasiswa, dosen, prodi, PT, dan detail mahasiswa via NIM",
+      "description": "Pencarian data PDDikti: mahasiswa, prodi, PT, dan detail mahasiswa via NIM (dosen dihapus)",
       "usage": ".pddikti <nama> | .pddikti --detail <nama> | .pddikti nim <nim>",
       "examples": [
-        ".pddikti valensia wahyu\n.pddikti dosen agus\n.pddikti pt telkom\n.pddikti nim 3506250706070001"
+        ".pddikti valensia wahyu\n.pddikti pt telkom\n.pddikti nim 3506250706070001"
       ],
       "flags": {
         "limit": true
@@ -2719,8 +2707,8 @@
       "name": "quoted",
       "aliases": [],
       "category": "tools",
-      "description": "Ambil JSON message dari pesan yang direply",
-      "usage": ".q (reply pesan)",
+      "description": "Inspect payload pesan (reply / forward ke bot) — raw lengkap semua field",
+      "usage": ".q (reply atau forward pesan)",
       "examples": [],
       "flags": {
         "owner": true
@@ -2771,6 +2759,20 @@
       "flags": {
         "limit": true
       },
+      "type": "plugin"
+    },
+    {
+      "name": "reactmsg",
+      "aliases": [
+        "rmsg"
+      ],
+      "category": "tools",
+      "description": "React ke pesan yang di-reply dengan teks/emoji bebas",
+      "usage": "reply pesan + .reactmsg <teks>",
+      "examples": [
+        ".reactmsg 💔"
+      ],
+      "flags": {},
       "type": "plugin"
     },
     {
@@ -2939,6 +2941,22 @@
       "usage": ".scanrepo <github-url>",
       "examples": [
         ".scanrepo https://github.com/owner/repo"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "scribd",
+      "aliases": [
+        "scribddl"
+      ],
+      "category": "tools",
+      "description": "Download dokumen Scribd sebagai PDF (via vdownloaders, CF-pass headful chrome)",
+      "usage": ".scribd <url dokumen scribd>",
+      "examples": [
+        ".scribd https://www.scribd.com/document/25916830/Beginning-MySQL"
       ],
       "flags": {
         "limit": true
@@ -3702,7 +3720,9 @@
     },
     {
       "name": "weather",
-      "aliases": [],
+      "aliases": [
+        "cuaca"
+      ],
       "category": "tools",
       "description": "Cek cuaca kota dan buat weather card",
       "usage": ".weather <kota>",
@@ -5677,6 +5697,24 @@
       "category": "game",
       "description": "Game sambung kata dari huruf akhir kata sebelumnya (KBBI) — special from Ai~! ⭐",
       "usage": ".sambungkata | .sambungkata start | .sambungkata stop",
+      "examples": [
+        ".sambungkata"
+      ],
+      "flags": {
+        "group": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "sambungkata-en",
+      "aliases": [
+        "skaten",
+        "sambungkataen",
+        "wordchain-en"
+      ],
+      "category": "game",
+      "description": "English word chain — next word starts with the last letter — special from Ai~! ⭐",
+      "usage": ".sambungkata-en | .sambungkata-en start | .sambungkata-en stop",
       "examples": [
         ".sambungkata"
       ],
@@ -17259,6 +17297,23 @@
       "usage": ".neko <judul | url_nekopoi>",
       "examples": [
         ".neko succubus stayed life"
+      ],
+      "flags": {
+        "premium": true,
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "nhentai",
+      "aliases": [
+        "nh"
+      ],
+      "category": "premium",
+      "description": "Kirim link/kode nhentai, langsung jadi PDF. Bisa juga cari judul (18+, konten karakter di bawah umur diblokir)",
+      "usage": ".nhentai <link | kode | kata kunci>",
+      "examples": [
+        ".nhentai https://nhentai.net/g/709563/"
       ],
       "flags": {
         "premium": true,

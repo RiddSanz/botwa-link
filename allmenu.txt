@@ -5,9 +5,9 @@
 
 ✦ *Informasi Bot*
 • Nama   : Rimuru-MD
-• Fitur  : 1418 fitur
+• Fitur  : 1421 fitur
 • Versi  : 5.3.18
-• Waktu  : 13:30:21 WIB
+• Waktu  : 23:35:43 WIB
 
 ✦ *Kelebihan Bot Ini*
 • Fast response
@@ -91,7 +91,6 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .collatz
 ┆ ⇝ .colongsw
 ┆ ⇝ .compresspdf 🅛
-┆ ⇝ .cuaca 🅛
 ┆ ⇝ .dafont 🅛
 ┆ ⇝ .dbinary 🅛
 ┆ ⇝ .debiner
@@ -181,6 +180,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .qwa 🅛
 ┆ ⇝ .randomname 🅛
 ┆ ⇝ .reactch 🅛
+┆ ⇝ .reactmsg
 ┆ ⇝ .readmore 🅛
 ┆ ⇝ .readqr 🅛
 ┆ ⇝ .remind 🅛
@@ -192,6 +192,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .rvo 🅛
 ┆ ⇝ .s2c
 ┆ ⇝ .scanrepo 🅛
+┆ ⇝ .scribd 🅛
 ┆ ⇝ .searchcode
 ┆ ⇝ .searchgist 🅛
 ┆ ⇝ .sendngl
@@ -374,6 +375,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .rimuru-chess 🅖
 ┆ ⇝ .rimuru-tebakangka 🅖
 ┆ ⇝ .sambungkata 🅖
+┆ ⇝ .sambungkata-en 🅖
 ┆ ⇝ .siapakahaku
 ┆ ⇝ .slot
 ┆ ⇝ .slot2
@@ -1138,6 +1140,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .msgch 🅞 🅟 🅛
 ┆ ⇝ .nanobananapro 🅟 🅛
 ┆ ⇝ .nekopoi 🅟 🅛
+┆ ⇝ .nhentai 🅟 🅛
 ┆ ⇝ .numbgen 🅟
 ┆ ⇝ .rch 🅟 🅛
 ┆ ⇝ .swhdv2 🅟 🅛
