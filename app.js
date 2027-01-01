@@ -224,7 +224,6 @@ const MENU = {
       "ptv",
       "qrcodefile",
       "qrcustom",
-      "quoted",
       "qwa",
       "randomname",
       "reactch",
@@ -1203,6 +1202,7 @@ const MENU = {
     "emoji": "⭐",
     "commands": [
       "age-detection",
+      "betabanana",
       "cekowner",
       "cekpartner",
       "cekprem",
@@ -1220,7 +1220,6 @@ const MENU = {
       "msgch",
       "nanobananapro",
       "nekopoi",
-      "nhentai",
       "numbgen",
       "rch",
       "swhdv2",
@@ -1448,7 +1447,8 @@ const MENU = {
   "NSFW": {
     "emoji": "🔞",
     "commands": [
-      "nekodl"
+      "nekodl",
+      "nhentai"
     ]
   },
   "PRIMBON": {

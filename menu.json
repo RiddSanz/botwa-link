@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:39:33.323Z",
+  "generatedAt": "2027-01-01T12:52:14.327Z",
   "bot": {
     "name": "Rimuru-MD",
     "version": "5.3.18",
@@ -8,7 +8,7 @@
   "stats": {
     "commands": 1421,
     "categories": 36,
-    "aliases": 2914,
+    "aliases": 2916,
     "withDescription": 1406
   },
   "categories": [
@@ -28,7 +28,7 @@
       "id": "tools",
       "label": "TOOLS",
       "emoji": "🛠️",
-      "count": 182
+      "count": 181
     },
     {
       "id": "fun",
@@ -190,7 +190,7 @@
       "id": "nsfw",
       "label": "NSFW",
       "emoji": "🔞",
-      "count": 1
+      "count": 2
     },
     {
       "id": "primbon",
@@ -2704,18 +2704,6 @@
       "type": "plugin"
     },
     {
-      "name": "quoted",
-      "aliases": [],
-      "category": "tools",
-      "description": "Inspect payload pesan (reply / forward ke bot) — raw lengkap semua field",
-      "usage": ".q (reply atau forward pesan)",
-      "examples": [],
-      "flags": {
-        "owner": true
-      },
-      "type": "plugin"
-    },
-    {
       "name": "qwa",
       "aliases": [
         "quotewa",
@@ -2953,7 +2941,7 @@
         "scribddl"
       ],
       "category": "tools",
-      "description": "Download dokumen Scribd sebagai PDF (via vdownloaders, CF-pass headful chrome)",
+      "description": "Download dokumen Scribd sebagai PDF (via vdownloaders)",
       "usage": ".scribd <url dokumen scribd>",
       "examples": [
         ".scribd https://www.scribd.com/document/25916830/Beginning-MySQL"
@@ -17010,6 +16998,24 @@
       "type": "plugin"
     },
     {
+      "name": "betabanana",
+      "aliases": [
+        "bananagen",
+        "bba"
+      ],
+      "category": "premium",
+      "description": "Edit atau buat gambar dengan AI menggunakan prompt",
+      "usage": ".betabanana <prompt> (reply/kirim gambar untuk edit)",
+      "examples": [
+        ".betabanana make it anime style"
+      ],
+      "flags": {
+        "premium": true,
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
       "name": "cekowner",
       "aliases": [
         "ownerinfo"
@@ -17297,23 +17303,6 @@
       "usage": ".neko <judul | url_nekopoi>",
       "examples": [
         ".neko succubus stayed life"
-      ],
-      "flags": {
-        "premium": true,
-        "limit": true
-      },
-      "type": "plugin"
-    },
-    {
-      "name": "nhentai",
-      "aliases": [
-        "nh"
-      ],
-      "category": "premium",
-      "description": "Kirim link/kode nhentai, langsung jadi PDF. Bisa juga cari judul (18+, konten karakter di bawah umur diblokir)",
-      "usage": ".nhentai <link | kode | kata kunci>",
-      "examples": [
-        ".nhentai https://nhentai.net/g/709563/"
       ],
       "flags": {
         "premium": true,
@@ -20150,6 +20139,22 @@
       "usage": ".nekodl <url episode> [quality]",
       "examples": [
         ".nekodl https://nekopoi.care/xxx-episode-1-subtitle-indonesia/ 720p"
+      ],
+      "flags": {
+        "limit": true
+      },
+      "type": "plugin"
+    },
+    {
+      "name": "nhentai",
+      "aliases": [
+        "nh"
+      ],
+      "category": "nsfw",
+      "description": "Kirim link/kode nhentai, langsung jadi PDF. Bisa juga cari judul (18+, konten karakter di bawah umur diblokir)",
+      "usage": ".nhentai <link | kode | kata kunci>",
+      "examples": [
+        ".nhentai https://nhentai.net/g/709563/"
       ],
       "flags": {
         "limit": true

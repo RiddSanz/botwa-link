@@ -7,7 +7,7 @@
 • Nama   : Rimuru-MD
 • Fitur  : 1421 fitur
 • Versi  : 5.3.18
-• Waktu  : 23:35:43 WIB
+• Waktu  : 19:52:19 WIB
 
 ✦ *Kelebihan Bot Ini*
 • Fast response
@@ -176,7 +176,6 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .ptv 🅛
 ┆ ⇝ .qrcodefile 🅛
 ┆ ⇝ .qrcustom 🅛
-┆ ⇝ .quoted 🅞
 ┆ ⇝ .qwa 🅛
 ┆ ⇝ .randomname 🅛
 ┆ ⇝ .reactch 🅛
@@ -1123,6 +1122,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 
 ╭➤--「PREMIUM MENU 」
 ┆ ⇝ .age-detection 🅟 🅛
+┆ ⇝ .betabanana 🅟 🅛
 ┆ ⇝ .cekowner 🅟
 ┆ ⇝ .cekpartner 🅟
 ┆ ⇝ .cekprem 🅟
@@ -1140,7 +1140,6 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 ┆ ⇝ .msgch 🅞 🅟 🅛
 ┆ ⇝ .nanobananapro 🅟 🅛
 ┆ ⇝ .nekopoi 🅟 🅛
-┆ ⇝ .nhentai 🅟 🅛
 ┆ ⇝ .numbgen 🅟
 ┆ ⇝ .rch 🅟 🅛
 ┆ ⇝ .swhdv2 🅟 🅛
@@ -1347,6 +1346,7 @@ Gunakan sesuai kebutuhan dan jangan lupa gunakan dengan bijak.
 
 ╭➤--「NSFW MENU 」
 ┆ ⇝ .nekodl 🅛
+┆ ⇝ .nhentai 🅛
 ╰➤-------------------------------
 
 ╭➤--「PRIMBON MENU 」
